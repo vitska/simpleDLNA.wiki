@@ -6,4 +6,7 @@ Changes from NMaier targets:
  
 2. SQLite possibly replaced with key-value store.
  
- 
+ Roadmap:
+1. directory filtering, mounting points
+
+2. web GUI for configuration
