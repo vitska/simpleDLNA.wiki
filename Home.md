@@ -6,6 +6,8 @@ Changes from NMaier targets (possible VS2015 converted version so VS2010 version
  
 2. SQLite possibly replaced with key-value store.
  
+Tested Mono (4.0.1) sdlna.exe, Centos7 by default blocks incoming connections and broadcasts.
+
  Road-map:
 1. directory filtering, mounting points
 
