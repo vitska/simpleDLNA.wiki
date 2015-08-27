@@ -5,8 +5,8 @@ Changes from NMaier targets (possible VS2015 converted version so VS2010 version
 1. Interface/assembly isolation of major dependency pack's, e.g. SQLite, log4net, ffmpeg
 2. SQLite possibly replaced with key-value store.
  
-_Tested Mono (4.0.1) sdlna.exe, Centos7 by default blocks incoming connections and broadcasts._
+/Tested Mono (4.0.1) sdlna.exe, Centos7 by default blocks incoming connections and broadcasts./
 
-_Road-map:_
+/Road-map:/
 1. Directory filtering, mounting points
 2. Web GUI for configuration
