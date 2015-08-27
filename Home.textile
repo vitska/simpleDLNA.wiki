@@ -10,5 +10,4 @@ Tested Mono (4.0.1) sdlna.exe, Centos7 by default blocks incoming connections an
 
  Road-map:
 1. directory filtering, mounting points
-
 2. web GUI for configuration
